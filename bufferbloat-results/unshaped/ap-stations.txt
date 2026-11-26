@@ -1,0 +1,31 @@
+Station 00:15:6d:84:92:cd (on wlp3s0)
+	inactive time:	210 ms
+	rx bytes:	3648494
+	rx packets:	36226
+	tx bytes:	106058353
+	tx packets:	69951
+	tx retries:	4186
+	tx failed:	0
+	rx drop misc:	28
+	signal:  	-71 [-71, -95] dBm
+	signal avg:	-70 [-70, -95] dBm
+	tx bitrate:	54.0 MBit/s
+	tx duration:	19615018 us
+	rx bitrate:	54.0 MBit/s
+	rx duration:	1900532 us
+	airtime weight: 256
+	expected throughput:	19.133Mbps
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	no
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	111 seconds
+	associated at [boottime]:	238.810s
+	associated at:	1795588262941 ms
+	current time:	1795588374037 ms

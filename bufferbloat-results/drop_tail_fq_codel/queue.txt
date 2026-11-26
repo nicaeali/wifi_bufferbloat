@@ -1,0 +1,630 @@
+1795588470.895582902
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 35107407 bytes 24187 pkt (dropped 0, overlimits 26049 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 24098 bytes 245 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 237 drop_overlimit 0 new_flow_count 245 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+1795588471.399938944
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 35611670 bytes 24536 pkt (dropped 3, overlimits 26376 requeues 0) 
+ backlog 15140b 7p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 534417 bytes 598 pkt (dropped 3, overlimits 0 requeues 0) 
+ backlog 15140b 7p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 264 ecn_mark 0 memory_used 26112
+  new_flows_len 0 old_flows_len 1
+1795588471.903935720
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 36112270 bytes 24876 pkt (dropped 4, overlimits 26681 requeues 0) 
+ backlog 19682b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 1036531 bytes 939 pkt (dropped 4, overlimits 0 requeues 0) 
+ backlog 19682b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 274 ecn_mark 0 memory_used 13504
+  new_flows_len 0 old_flows_len 1
+1795588472.407736333
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 36620440 bytes 25221 pkt (dropped 6, overlimits 27017 requeues 0) 
+ backlog 10598b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 1540159 bytes 1281 pkt (dropped 6, overlimits 0 requeues 0) 
+ backlog 10598b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 284 ecn_mark 0 memory_used 9160
+  new_flows_len 0 old_flows_len 1
+1795588472.911563811
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 37124068 bytes 25563 pkt (dropped 7, overlimits 27341 requeues 0) 
+ backlog 12112b 7p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 2042273 bytes 1622 pkt (dropped 7, overlimits 0 requeues 0) 
+ backlog 12112b 7p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 294 ecn_mark 0 memory_used 25616
+  new_flows_len 0 old_flows_len 1
+1795588473.415499099
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 37627696 bytes 25905 pkt (dropped 9, overlimits 27652 requeues 0) 
+ backlog 10598b 2p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 2547415 bytes 1965 pkt (dropped 9, overlimits 0 requeues 0) 
+ backlog 10598b 2p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 304 ecn_mark 0 memory_used 8200
+  new_flows_len 0 old_flows_len 1
+1795588473.919386776
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 38128296 bytes 26245 pkt (dropped 11, overlimits 27966 requeues 0) 
+ backlog 12112b 2p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 3051043 bytes 2307 pkt (dropped 11, overlimits 0 requeues 0) 
+ backlog 12112b 2p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 314 ecn_mark 0 memory_used 6752
+  new_flows_len 0 old_flows_len 1
+1795588474.423161682
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 38635189 bytes 26590 pkt (dropped 13, overlimits 28280 requeues 0) 
+ backlog 10598b 7p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 3553394 bytes 2649 pkt (dropped 13, overlimits 0 requeues 0) 
+ backlog 10598b 7p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 325 ecn_mark 0 memory_used 24168
+  new_flows_len 0 old_flows_len 1
+1795588474.926946847
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 39135789 bytes 26930 pkt (dropped 14, overlimits 28599 requeues 0) 
+ backlog 21196b 8p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 4057022 bytes 2991 pkt (dropped 14, overlimits 0 requeues 0) 
+ backlog 21196b 8p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 335 ecn_mark 0 memory_used 34312
+  new_flows_len 0 old_flows_len 1
+1795588475.430745686
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 39643959 bytes 27275 pkt (dropped 16, overlimits 28897 requeues 0) 
+ backlog 9084b 6p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 4562164 bytes 3334 pkt (dropped 16, overlimits 0 requeues 0) 
+ backlog 9084b 6p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 345 ecn_mark 0 memory_used 21760
+  new_flows_len 0 old_flows_len 1
+1795588475.934616359
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 40147587 bytes 27617 pkt (dropped 18, overlimits 29212 requeues 0) 
+ backlog 15140b 9p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 5065792 bytes 3676 pkt (dropped 18, overlimits 0 requeues 0) 
+ backlog 15140b 9p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 355 ecn_mark 0 memory_used 34320
+  new_flows_len 0 old_flows_len 1
+1795588476.438474591
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 40651215 bytes 27959 pkt (dropped 20, overlimits 29536 requeues 0) 
+ backlog 13626b 8p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 5569420 bytes 4018 pkt (dropped 20, overlimits 0 requeues 0) 
+ backlog 13626b 8p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 365 ecn_mark 0 memory_used 29968
+  new_flows_len 0 old_flows_len 1
+1795588476.942246744
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 41154843 bytes 28301 pkt (dropped 22, overlimits 29873 requeues 0) 
+ backlog 18168b 8p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 6073048 bytes 4360 pkt (dropped 22, overlimits 0 requeues 0) 
+ backlog 18168b 8p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 375 ecn_mark 0 memory_used 34312
+  new_flows_len 0 old_flows_len 1
+1795588477.446094559
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 41658471 bytes 28643 pkt (dropped 23, overlimits 30170 requeues 0) 
+ backlog 22710b 9p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 6576676 bytes 4702 pkt (dropped 23, overlimits 0 requeues 0) 
+ backlog 22710b 9p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 386 ecn_mark 0 memory_used 39616
+  new_flows_len 0 old_flows_len 1
+1795588477.949852178
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 42162099 bytes 28985 pkt (dropped 25, overlimits 30494 requeues 0) 
+ backlog 9084b 5p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 7080304 bytes 5044 pkt (dropped 25, overlimits 0 requeues 0) 
+ backlog 9084b 5p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 396 ecn_mark 0 memory_used 16912
+  new_flows_len 0 old_flows_len 1
+1795588478.453717022
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 42661087 bytes 29323 pkt (dropped 27, overlimits 30807 requeues 0) 
+ backlog 16752b 4p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 7583834 bytes 5385 pkt (dropped 27, overlimits 0 requeues 0) 
+ backlog 16752b 4p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 406 ecn_mark 0 memory_used 13016
+  new_flows_len 1 old_flows_len 1
+1795588478.957529332
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 43170771 bytes 29669 pkt (dropped 28, overlimits 31147 requeues 0) 
+ backlog 7570b 1p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 8095032 bytes 5732 pkt (dropped 28, overlimits 0 requeues 0) 
+ backlog 7570b 1p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 415 ecn_mark 0
+  new_flows_len 0 old_flows_len 1
+1795588479.461380216
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 43674399 bytes 30011 pkt (dropped 29, overlimits 31454 requeues 0) 
+ backlog 16654b 8p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 8592604 bytes 6070 pkt (dropped 29, overlimits 0 requeues 0) 
+ backlog 16654b 8p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 425 ecn_mark 0 memory_used 32864
+  new_flows_len 0 old_flows_len 1
+1795588479.965277791
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 44176513 bytes 30352 pkt (dropped 32, overlimits 31779 requeues 0) 
+ backlog 12112b 7p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 9096232 bytes 6412 pkt (dropped 32, overlimits 0 requeues 0) 
+ backlog 12112b 7p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 435 ecn_mark 0 memory_used 26112
+  new_flows_len 0 old_flows_len 1
+1795588480.469119894
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 44678627 bytes 30693 pkt (dropped 34, overlimits 32099 requeues 0) 
+ backlog 15140b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 9599860 bytes 6754 pkt (dropped 34, overlimits 0 requeues 0) 
+ backlog 15140b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 445 ecn_mark 0 memory_used 12056
+  new_flows_len 0 old_flows_len 1
+1795588480.972935060
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 45185283 bytes 31037 pkt (dropped 35, overlimits 32398 requeues 0) 
+ backlog 9084b 6p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 10103488 bytes 7096 pkt (dropped 35, overlimits 0 requeues 0) 
+ backlog 9084b 6p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 455 ecn_mark 0 memory_used 21760
+  new_flows_len 0 old_flows_len 1
+1795588481.476873235
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 45687397 bytes 31378 pkt (dropped 37, overlimits 32706 requeues 0) 
+ backlog 19682b 4p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 10607116 bytes 7438 pkt (dropped 37, overlimits 0 requeues 0) 
+ backlog 19682b 4p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 465 ecn_mark 0 memory_used 18808
+  new_flows_len 0 old_flows_len 1
+1795588481.980762700
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 46187997 bytes 31718 pkt (dropped 39, overlimits 33024 requeues 0) 
+ backlog 16654b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 11112258 bytes 7781 pkt (dropped 39, overlimits 0 requeues 0) 
+ backlog 16654b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 475 ecn_mark 0 memory_used 10608
+  new_flows_len 0 old_flows_len 1
+1795588482.484604350
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 46697681 bytes 32064 pkt (dropped 41, overlimits 33340 requeues 0) 
+ backlog 9084b 2p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 11617400 bytes 8124 pkt (dropped 41, overlimits 0 requeues 0) 
+ backlog 9084b 2p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 485 ecn_mark 0 memory_used 6752
+  new_flows_len 0 old_flows_len 1
+1795588482.988412904
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 47201309 bytes 32406 pkt (dropped 43, overlimits 33659 requeues 0) 
+ backlog 4542b 1p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 12122542 bytes 8467 pkt (dropped 43, overlimits 0 requeues 0) 
+ backlog 4542b 1p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 495 ecn_mark 0
+  new_flows_len 0 old_flows_len 1
+1795588483.492185232
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 47701909 bytes 32746 pkt (dropped 45, overlimits 33976 requeues 0) 
+ backlog 10598b 2p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 12623142 bytes 8807 pkt (dropped 45, overlimits 0 requeues 0) 
+ backlog 10598b 2p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 505 ecn_mark 0 memory_used 6752
+  new_flows_len 0 old_flows_len 1
+1795588483.996042800
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 48207051 bytes 33089 pkt (dropped 47, overlimits 34282 requeues 0) 
+ backlog 12112b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 13128284 bytes 9150 pkt (dropped 47, overlimits 0 requeues 0) 
+ backlog 12112b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 515 ecn_mark 0 memory_used 9160
+  new_flows_len 0 old_flows_len 1
+1795588484.499835589
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 48712193 bytes 33432 pkt (dropped 49, overlimits 34599 requeues 0) 
+ backlog 13626b 7p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 13630398 bytes 9491 pkt (dropped 49, overlimits 0 requeues 0) 
+ backlog 13626b 7p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 525 ecn_mark 0 memory_used 17344
+  new_flows_len 0 old_flows_len 1
+1795588485.003891153
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 49215821 bytes 33774 pkt (dropped 50, overlimits 34903 requeues 0) 
+ backlog 9084b 2p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 14134026 bytes 9833 pkt (dropped 50, overlimits 0 requeues 0) 
+ backlog 9084b 2p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 535 ecn_mark 0 memory_used 8200
+  new_flows_len 0 old_flows_len 1
+1795588485.507687269
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 49719449 bytes 34116 pkt (dropped 52, overlimits 35232 requeues 0) 
+ backlog 9084b 6p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 14637654 bytes 10175 pkt (dropped 52, overlimits 0 requeues 0) 
+ backlog 9084b 6p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 545 ecn_mark 0 memory_used 21760
+  new_flows_len 0 old_flows_len 1
+1795588486.011435595
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 50224591 bytes 34459 pkt (dropped 53, overlimits 35535 requeues 0) 
+ backlog 15140b 9p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 15142796 bytes 10518 pkt (dropped 53, overlimits 0 requeues 0) 
+ backlog 15140b 9p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 555 ecn_mark 0 memory_used 34320
+  new_flows_len 0 old_flows_len 1
+1795588486.515195333
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 50726705 bytes 34800 pkt (dropped 55, overlimits 35849 requeues 0) 
+ backlog 16654b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 15649452 bytes 10862 pkt (dropped 55, overlimits 0 requeues 0) 
+ backlog 16654b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 566 ecn_mark 0 memory_used 12056
+  new_flows_len 0 old_flows_len 1
+1795588487.019026850
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 51231847 bytes 35143 pkt (dropped 57, overlimits 36164 requeues 0) 
+ backlog 12112b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 16151566 bytes 11203 pkt (dropped 57, overlimits 0 requeues 0) 
+ backlog 12112b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 576 ecn_mark 0 memory_used 10608
+  new_flows_len 0 old_flows_len 1
+1795588487.522805421
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 51732349 bytes 35482 pkt (dropped 58, overlimits 36466 requeues 0) 
+ backlog 18168b 8p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 16656610 bytes 11545 pkt (dropped 58, overlimits 0 requeues 0) 
+ backlog 18168b 8p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 585 ecn_mark 0 memory_used 28520
+  new_flows_len 0 old_flows_len 1
+1795588488.026577101
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 52239005 bytes 35826 pkt (dropped 60, overlimits 36780 requeues 0) 
+ backlog 18168b 9p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 17158724 bytes 11886 pkt (dropped 60, overlimits 0 requeues 0) 
+ backlog 18168b 9p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 596 ecn_mark 0 memory_used 35768
+  new_flows_len 0 old_flows_len 1
+1795588488.530331331
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 52742633 bytes 36168 pkt (dropped 61, overlimits 37097 requeues 0) 
+ backlog 13626b 6p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 17660838 bytes 12227 pkt (dropped 61, overlimits 0 requeues 0) 
+ backlog 13626b 6p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 606 ecn_mark 0 memory_used 24160
+  new_flows_len 0 old_flows_len 1
+1795588489.034115819
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 53246261 bytes 36510 pkt (dropped 64, overlimits 37433 requeues 0) 
+ backlog 12112b 7p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 18165980 bytes 12570 pkt (dropped 64, overlimits 0 requeues 0) 
+ backlog 12112b 7p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 616 ecn_mark 0 memory_used 26112
+  new_flows_len 0 old_flows_len 1
+1795588489.537976378
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 53748375 bytes 36851 pkt (dropped 65, overlimits 37730 requeues 0) 
+ backlog 18168b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 18672636 bytes 12914 pkt (dropped 65, overlimits 0 requeues 0) 
+ backlog 18168b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 627 ecn_mark 0 memory_used 12056
+  new_flows_len 0 old_flows_len 1
+1795588490.041747158
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 54253517 bytes 37194 pkt (dropped 67, overlimits 38027 requeues 0) 
+ backlog 10598b 2p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 19173236 bytes 13254 pkt (dropped 67, overlimits 0 requeues 0) 
+ backlog 10598b 2p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 637 ecn_mark 0 memory_used 8200
+  new_flows_len 0 old_flows_len 1
+1795588490.545478202
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 54758659 bytes 37537 pkt (dropped 69, overlimits 38362 requeues 0) 
+ backlog 13626b 7p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 19676864 bytes 13596 pkt (dropped 69, overlimits 0 requeues 0) 
+ backlog 13626b 7p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 647 ecn_mark 0 memory_used 17344
+  new_flows_len 0 old_flows_len 1
+1795588491.049245950
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 55262287 bytes 37879 pkt (dropped 70, overlimits 38671 requeues 0) 
+ backlog 15140b 9p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 20180492 bytes 13938 pkt (dropped 70, overlimits 0 requeues 0) 
+ backlog 15140b 9p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 657 ecn_mark 0 memory_used 34320
+  new_flows_len 0 old_flows_len 1
+1795588491.553124645
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 55765915 bytes 38221 pkt (dropped 72, overlimits 39026 requeues 0) 
+ backlog 6056b 4p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 20684120 bytes 14280 pkt (dropped 72, overlimits 0 requeues 0) 
+ backlog 6056b 4p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 667 ecn_mark 0 memory_used 13056
+  new_flows_len 0 old_flows_len 1
+1795588492.057078169
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 56269543 bytes 38563 pkt (dropped 73, overlimits 39356 requeues 0) 
+ backlog 12112b 4p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 21187748 bytes 14622 pkt (dropped 73, overlimits 0 requeues 0) 
+ backlog 12112b 4p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 677 ecn_mark 0 memory_used 16904
+  new_flows_len 0 old_flows_len 1
+1795588492.560973956
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 56773171 bytes 38905 pkt (dropped 75, overlimits 39655 requeues 0) 
+ backlog 13626b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 21691376 bytes 14964 pkt (dropped 75, overlimits 0 requeues 0) 
+ backlog 13626b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 687 ecn_mark 0 memory_used 13504
+  new_flows_len 0 old_flows_len 1
+1795588493.064873745
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 57275285 bytes 39246 pkt (dropped 77, overlimits 39976 requeues 0) 
+ backlog 21196b 9p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 22195004 bytes 15306 pkt (dropped 77, overlimits 0 requeues 0) 
+ backlog 21196b 9p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 697 ecn_mark 0 memory_used 36720
+  new_flows_len 0 old_flows_len 1
+1795588493.568602820
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 57779150 bytes 39589 pkt (dropped 79, overlimits 40292 requeues 0) 
+ backlog 18168b 9p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 22700383 bytes 15650 pkt (dropped 79, overlimits 0 requeues 0) 
+ backlog 18168b 9p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 708 ecn_mark 0 memory_used 34320
+  new_flows_len 0 old_flows_len 1
+1795588494.072342989
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 58284194 bytes 39931 pkt (dropped 81, overlimits 40603 requeues 0) 
+ backlog 21196b 11p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 23202399 bytes 15990 pkt (dropped 81, overlimits 0 requeues 0) 
+ backlog 21196b 11p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 718 ecn_mark 0 memory_used 45920
+  new_flows_len 0 old_flows_len 1
+1795588494.576170292
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 58787822 bytes 40273 pkt (dropped 83, overlimits 40934 requeues 0) 
+ backlog 7570b 2p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 23707541 bytes 16333 pkt (dropped 83, overlimits 0 requeues 0) 
+ backlog 7570b 2p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 728 ecn_mark 0 memory_used 5304
+  new_flows_len 0 old_flows_len 1
+1795588495.079724584
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 59289838 bytes 40613 pkt (dropped 85, overlimits 41245 requeues 0) 
+ backlog 18168b 9p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 24209557 bytes 16673 pkt (dropped 85, overlimits 0 requeues 0) 
+ backlog 18168b 9p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 737 ecn_mark 0 memory_used 33824
+  new_flows_len 0 old_flows_len 1
+1795588495.582846104
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 59794980 bytes 40956 pkt (dropped 86, overlimits 41574 requeues 0) 
+ backlog 13626b 6p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 24713185 bytes 17015 pkt (dropped 86, overlimits 0 requeues 0) 
+ backlog 13626b 6p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 747 ecn_mark 0 memory_used 24160
+  new_flows_len 0 old_flows_len 1
+1795588496.086410564
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 60297094 bytes 41297 pkt (dropped 88, overlimits 41879 requeues 0) 
+ backlog 13626b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 25218327 bytes 17358 pkt (dropped 88, overlimits 0 requeues 0) 
+ backlog 13626b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 757 ecn_mark 0 memory_used 10608
+  new_flows_len 0 old_flows_len 1
+1795588496.589452086
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 60802236 bytes 41640 pkt (dropped 89, overlimits 42209 requeues 0) 
+ backlog 10598b 7p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 25720441 bytes 17699 pkt (dropped 89, overlimits 0 requeues 0) 
+ backlog 10598b 7p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 767 ecn_mark 0 memory_used 26112
+  new_flows_len 0 old_flows_len 1
+1795588497.092969679
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 61302836 bytes 41980 pkt (dropped 91, overlimits 42500 requeues 0) 
+ backlog 18168b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 26225583 bytes 18042 pkt (dropped 91, overlimits 0 requeues 0) 
+ backlog 18168b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 777 ecn_mark 0 memory_used 13504
+  new_flows_len 0 old_flows_len 1
+1795588497.596004526
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 61807978 bytes 42323 pkt (dropped 92, overlimits 42844 requeues 0) 
+ backlog 24224b 15p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 26726183 bytes 18382 pkt (dropped 92, overlimits 0 requeues 0) 
+ backlog 24224b 15p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 787 ecn_mark 0 memory_used 60432
+  new_flows_len 0 old_flows_len 1
+1795588498.099548259
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 62311606 bytes 42665 pkt (dropped 94, overlimits 43184 requeues 0) 
+ backlog 13626b 8p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 27231325 bytes 18725 pkt (dropped 94, overlimits 0 requeues 0) 
+ backlog 13626b 8p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 797 ecn_mark 0 memory_used 30464
+  new_flows_len 0 old_flows_len 1
+1795588498.602652644
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 62813720 bytes 43006 pkt (dropped 95, overlimits 43508 requeues 0) 
+ backlog 13626b 8p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 27733439 bytes 19066 pkt (dropped 95, overlimits 0 requeues 0) 
+ backlog 13626b 8p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 807 ecn_mark 0 memory_used 30464
+  new_flows_len 0 old_flows_len 1
+1795588499.106159682
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 63318862 bytes 43349 pkt (dropped 97, overlimits 43810 requeues 0) 
+ backlog 10598b 6p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 28237067 bytes 19408 pkt (dropped 97, overlimits 0 requeues 0) 
+ backlog 10598b 6p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 817 ecn_mark 0 memory_used 21264
+  new_flows_len 0 old_flows_len 1
+1795588499.609500380
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 63818678 bytes 43681 pkt (dropped 99, overlimits 44128 requeues 0) 
+ backlog 13626b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 28741425 bytes 19743 pkt (dropped 99, overlimits 0 requeues 0) 
+ backlog 13626b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 819 ecn_mark 0 memory_used 9160
+  new_flows_len 0 old_flows_len 1
+1795588500.112992501
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 64324354 bytes 44015 pkt (dropped 100, overlimits 44399 requeues 0) 
+ backlog 13626b 9p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 29242559 bytes 20074 pkt (dropped 100, overlimits 0 requeues 0) 
+ backlog 13626b 9p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 819 ecn_mark 0 memory_used 32872
+  new_flows_len 0 old_flows_len 1
+1795588500.616095924
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 64828516 bytes 44348 pkt (dropped 102, overlimits 44702 requeues 0) 
+ backlog 9084b 5p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 29746721 bytes 20407 pkt (dropped 102, overlimits 0 requeues 0) 
+ backlog 9084b 5p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 819 ecn_mark 0 memory_used 16912
+  new_flows_len 0 old_flows_len 1
+1795588501.119680506
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 65331164 bytes 44680 pkt (dropped 104, overlimits 45028 requeues 0) 
+ backlog 16654b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 30255425 bytes 20743 pkt (dropped 104, overlimits 0 requeues 0) 
+ backlog 16654b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 819 ecn_mark 0 memory_used 10608
+  new_flows_len 0 old_flows_len 1
+1795588501.622759262
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 65835326 bytes 45013 pkt (dropped 105, overlimits 45317 requeues 0) 
+ backlog 15140b 9p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 30753531 bytes 21072 pkt (dropped 105, overlimits 0 requeues 0) 
+ backlog 15140b 9p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 819 ecn_mark 0 memory_used 34320
+  new_flows_len 0 old_flows_len 1
+1795588502.126355058
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 66337974 bytes 45345 pkt (dropped 107, overlimits 45614 requeues 0) 
+ backlog 10598b 4p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 31256179 bytes 21404 pkt (dropped 107, overlimits 0 requeues 0) 
+ backlog 10598b 4p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 819 ecn_mark 0 memory_used 15456
+  new_flows_len 0 old_flows_len 1
+1795588502.629693941
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 66842136 bytes 45678 pkt (dropped 109, overlimits 45894 requeues 0) 
+ backlog 16654b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 31764883 bytes 21740 pkt (dropped 109, overlimits 0 requeues 0) 
+ backlog 16654b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 819 ecn_mark 0 memory_used 12056
+  new_flows_len 0 old_flows_len 1
+1795588503.133608193
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 67343270 bytes 46009 pkt (dropped 111, overlimits 46204 requeues 0) 
+ backlog 16654b 3p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 32266017 bytes 22071 pkt (dropped 111, overlimits 0 requeues 0) 
+ backlog 16654b 3p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 819 ecn_mark 0 memory_used 12056
+  new_flows_len 0 old_flows_len 1
+1795588503.637387508
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 67850460 bytes 46344 pkt (dropped 112, overlimits 46483 requeues 0) 
+ backlog 10598b 4p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 32768665 bytes 22403 pkt (dropped 112, overlimits 0 requeues 0) 
+ backlog 10598b 4p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 819 ecn_mark 0 memory_used 15456
+  new_flows_len 0 old_flows_len 1
+1795588504.141173723
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 68353345 bytes 46677 pkt (dropped 114, overlimits 46787 requeues 0) 
+ backlog 10598b 4p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 33271550 bytes 22736 pkt (dropped 114, overlimits 0 requeues 0) 
+ backlog 10598b 4p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 820 ecn_mark 0 memory_used 15456
+  new_flows_len 0 old_flows_len 1
+1795588504.645068547
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 68857507 bytes 47010 pkt (dropped 116, overlimits 47089 requeues 0) 
+ backlog 10598b 4p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 33775712 bytes 23069 pkt (dropped 116, overlimits 0 requeues 0) 
+ backlog 10598b 4p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 820 ecn_mark 0 memory_used 15456
+  new_flows_len 0 old_flows_len 1
+1795588505.148896827
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 69360155 bytes 47342 pkt (dropped 117, overlimits 47389 requeues 0) 
+ backlog 21196b 10p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 34284416 bytes 23405 pkt (dropped 117, overlimits 0 requeues 0) 
+ backlog 21196b 10p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 820 ecn_mark 0 memory_used 37224
+  new_flows_len 0 old_flows_len 1
+1795588505.652687775
+qdisc tbf 10: root refcnt 2 rate 8Mbit burst 8Kb lat 500ms 
+ Sent 69865831 bytes 47676 pkt (dropped 119, overlimits 47693 requeues 0) 
+ backlog 18168b 12p requeues 0
+qdisc fq_codel 20: parent 10:1 limit 1000p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 34784036 bytes 23735 pkt (dropped 119, overlimits 0 requeues 0) 
+ backlog 18168b 12p requeues 0
+  maxpacket 7570 drop_overlimit 0 new_flow_count 821 ecn_mark 0 memory_used 45928
+  new_flows_len 0 old_flows_len 1
